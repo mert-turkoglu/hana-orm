@@ -1,6 +1,6 @@
 # hana-orm for VS Code
 
-Language support for [hana-orm](https://github.com/tw4/hana-orm) `.hana` schema files.
+Language support for [hana-orm](https://github.com/mert-turkoglu/hana-orm) `.hana` schema files.
 
 - **Syntax highlighting** for datasource and generator blocks, models, views, enums, field types,
   attributes and `///` docs.

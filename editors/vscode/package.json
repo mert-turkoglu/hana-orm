@@ -7,7 +7,7 @@
   "license": "Apache-2.0",
   "repository": {
     "type": "git",
-    "url": "https://github.com/tw4/hana-orm.git",
+    "url": "https://github.com/mert-turkoglu/hana-orm.git",
     "directory": "editors/vscode"
   },
   "engines": {

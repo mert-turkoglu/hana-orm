@@ -45,10 +45,10 @@ export default defineConfig({
         },
       ],
       social: [
-        { icon: "github", label: "GitHub", href: "https://github.com/tw4/hana-orm" },
+        { icon: "github", label: "GitHub", href: "https://github.com/mert-turkoglu/hana-orm" },
         { icon: "npm", label: "npm", href: "https://www.npmjs.com/package/hana-orm" },
       ],
-      editLink: { baseUrl: "https://github.com/tw4/hana-orm/edit/main/docs/" },
+      editLink: { baseUrl: "https://github.com/mert-turkoglu/hana-orm/edit/main/docs/" },
       lastUpdated: true,
       expressiveCode: {
         shiki: { langs: [hanaGrammar] },
@@ -72,7 +72,7 @@ export default defineConfig({
         { label: "Tools", items: [{ autogenerate: { directory: "tools" } }] },
         { label: "Guides", items: [{ autogenerate: { directory: "guides" } }] },
         { label: "Reference", items: [{ autogenerate: { directory: "reference" } }] },
-        { label: "Changelog", link: "https://github.com/tw4/hana-orm/blob/main/CHANGELOG.md", attrs: { target: "_blank" } },
+        { label: "Changelog", link: "https://github.com/mert-turkoglu/hana-orm/blob/main/CHANGELOG.md", attrs: { target: "_blank" } },
       ],
     }),
   ],

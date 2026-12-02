@@ -100,8 +100,8 @@ pagination, relation ordering, implicit many-to-many), migrations (`plan`, `depl
 `resolve`, `baseline`, `diff`, `reset`, locking with heartbeat, renames and schema moves),
 `db pull` / `push` / `seed` / `execute`, the formatter and multi-file schemas.
 
-[Unreleased]: https://github.com/tw4/hana-orm/compare/v1.0.0-rc.3...main
-[1.0.0-rc.3]: https://github.com/tw4/hana-orm/compare/v1.0.0-rc.2...v1.0.0-rc.3
-[1.0.0-rc.2]: https://github.com/tw4/hana-orm/compare/v1.0.0-rc.1...v1.0.0-rc.2
-[1.0.0-rc.1]: https://github.com/tw4/hana-orm/releases/tag/v1.0.0-rc.1
-[0.1.0-alpha.0]: https://github.com/tw4/hana-orm/commits/main
+[Unreleased]: https://github.com/mert-turkoglu/hana-orm/compare/v1.0.0-rc.3...main
+[1.0.0-rc.3]: https://github.com/mert-turkoglu/hana-orm/compare/v1.0.0-rc.2...v1.0.0-rc.3
+[1.0.0-rc.2]: https://github.com/mert-turkoglu/hana-orm/compare/v1.0.0-rc.1...v1.0.0-rc.2
+[1.0.0-rc.1]: https://github.com/mert-turkoglu/hana-orm/releases/tag/v1.0.0-rc.1
+[0.1.0-alpha.0]: https://github.com/mert-turkoglu/hana-orm/commits/main

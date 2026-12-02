@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://tw4.github.io/hana-orm/"><img src="https://raw.githubusercontent.com/tw4/hana-orm/main/docs/public/social.png" alt="hana-orm: the type-safe ORM, made for SAP HANA" width="100%"></a>
+<a href="https://tw4.github.io/hana-orm/"><img src="https://raw.githubusercontent.com/mert-turkoglu/hana-orm/main/docs/public/social.png" alt="hana-orm: the type-safe ORM, made for SAP HANA" width="100%"></a>
 
 # hana-orm
 
@@ -11,9 +11,9 @@ migrations as plain SQL you can review.
 
 [![npm version](https://img.shields.io/npm/v/hana-orm?color=0f766e&label=npm)](https://www.npmjs.com/package/hana-orm)
 [![npm downloads](https://img.shields.io/npm/dm/hana-orm?color=0f766e)](https://www.npmjs.com/package/hana-orm)
-[![CI](https://github.com/tw4/hana-orm/actions/workflows/ci.yml/badge.svg)](https://github.com/tw4/hana-orm/actions/workflows/ci.yml)
+[![CI](https://github.com/mert-turkoglu/hana-orm/actions/workflows/ci.yml/badge.svg)](https://github.com/mert-turkoglu/hana-orm/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-Apache%202.0-0f766e)](LICENSE)
-[![GitHub stars](https://img.shields.io/github/stars/tw4/hana-orm?style=flat&color=0f766e)](https://github.com/tw4/hana-orm/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/tw4/hana-orm?style=flat&color=0f766e)](https://github.com/mert-turkoglu/hana-orm/stargazers)
 
 [**Documentation**](https://tw4.github.io/hana-orm/) ·
 [Getting started](https://tw4.github.io/hana-orm/getting-started/) ·
@@ -139,7 +139,7 @@ next.
 
 ## Support the project
 
-If hana-orm saves you time, **[give it a ⭐ on GitHub](https://github.com/tw4/hana-orm)**: it
+If hana-orm saves you time, **[give it a ⭐ on GitHub](https://github.com/mert-turkoglu/hana-orm)**: it
 helps other SAP developers find it. Bug reports, ideas and pull requests are welcome too.
 
 ## Contributing

@@ -129,7 +129,7 @@ function createContext(cwd: string, schemaPath: string): CliContext {
   };
 }
 
-const SCHEMA_TEMPLATE = `// hana-orm schema. Docs: https://github.com/tw4/hana-orm
+const SCHEMA_TEMPLATE = `// hana-orm schema. Docs: https://github.com/mert-turkoglu/hana-orm
 datasource db {
   provider = "hana"
   host     = env("HANA_HOST")

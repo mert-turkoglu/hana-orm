@@ -143,5 +143,5 @@ token.
 - `DatabaseError` has `hanaCode` (HANA's error number) and `sql` (the failing statement).
 
 If you think you found a bug, open an issue at
-<https://github.com/tw4/hana-orm/issues> with the hana-orm version, the HANA version, the schema
+<https://github.com/mert-turkoglu/hana-orm/issues> with the hana-orm version, the HANA version, the schema
 excerpt and the generated SQL.

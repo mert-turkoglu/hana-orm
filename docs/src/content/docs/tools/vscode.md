@@ -24,7 +24,7 @@ The extension bundles the schema compiler, so it needs nothing else installed.
 The extension lives in the repository under `editors/vscode`. Build and install it locally:
 
 ```sh
-git clone https://github.com/tw4/hana-orm.git
+git clone https://github.com/mert-turkoglu/hana-orm.git
 cd hana-orm/editors/vscode
 npm install
 npm run package                          # creates hana-orm-vscode-<version>.vsix

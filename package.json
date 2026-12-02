@@ -3,15 +3,15 @@
   "version": "1.0.0-rc.3",
   "description": "Type-safe TypeScript ORM for SAP HANA and HANA Cloud: Prisma-like schema, generated client, SQL-like query builder, migrations and a data browser.",
   "license": "Apache-2.0",
-  "author": "tw4 (https://github.com/tw4)",
+  "author": "tw4 (https://github.com/mert-turkoglu)",
   "type": "module",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/tw4/hana-orm.git"
+    "url": "git+https://github.com/mert-turkoglu/hana-orm.git"
   },
   "homepage": "https://tw4.github.io/hana-orm/",
   "bugs": {
-    "url": "https://github.com/tw4/hana-orm/issues"
+    "url": "https://github.com/mert-turkoglu/hana-orm/issues"
   },
   "keywords": [
     "sap",
