@@ -8,6 +8,15 @@ Each release section is used as the GitHub release notes (see [RELEASING.md](REL
 
 ## [Unreleased]
 
+## [1.0.0-rc.4] - 2026-12-02
+
+Metadata only; no code changes since `1.0.0-rc.3`.
+
+### Changed
+
+- The repository moved to `github.com/mert-turkoglu/hana-orm` and the documentation to
+  `mert-turkoglu.github.io/hana-orm`. The npm page now links there.
+
 ## [1.0.0-rc.3] - 2026-11-23
 
 Fixes from using the release candidate against an existing schema. `1.0.0-rc.1` and
@@ -100,7 +109,8 @@ pagination, relation ordering, implicit many-to-many), migrations (`plan`, `depl
 `resolve`, `baseline`, `diff`, `reset`, locking with heartbeat, renames and schema moves),
 `db pull` / `push` / `seed` / `execute`, the formatter and multi-file schemas.
 
-[Unreleased]: https://github.com/mert-turkoglu/hana-orm/compare/v1.0.0-rc.3...main
+[Unreleased]: https://github.com/mert-turkoglu/hana-orm/compare/v1.0.0-rc.4...main
+[1.0.0-rc.4]: https://github.com/mert-turkoglu/hana-orm/compare/v1.0.0-rc.3...v1.0.0-rc.4
 [1.0.0-rc.3]: https://github.com/mert-turkoglu/hana-orm/compare/v1.0.0-rc.2...v1.0.0-rc.3
 [1.0.0-rc.2]: https://github.com/mert-turkoglu/hana-orm/compare/v1.0.0-rc.1...v1.0.0-rc.2
 [1.0.0-rc.1]: https://github.com/mert-turkoglu/hana-orm/releases/tag/v1.0.0-rc.1
