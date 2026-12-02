@@ -67,7 +67,7 @@ Release candidate for 1.0: every v0.2, v0.3 and v1.0 roadmap item, including the
   publishing to npm with `next` / `latest` tags (#38). HANA does not run in GitHub Actions.
 - `hana-orm studio`: a local web page to browse, filter and edit the data of every model, with
   foreign-key navigation and a `--read-only` mode (#37).
-- Documentation site at <https://tw4.github.io/hana-orm/> with guides for moving from Prisma,
+- Documentation site at <https://mert-turkoglu.github.io/hana-orm/> with guides for moving from Prisma,
   TypeORM and `@sap/hana-client` (#36).
 - VS Code extension for `.hana` files: highlighting, diagnostics, formatting, go to definition and
   completion (`editors/vscode`, #35).

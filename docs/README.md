@@ -1,6 +1,6 @@
 # hana-orm documentation
 
-The site at <https://tw4.github.io/hana-orm/>, built with [Astro Starlight](https://starlight.astro.build/).
+The site at <https://mert-turkoglu.github.io/hana-orm/>, built with [Astro Starlight](https://starlight.astro.build/).
 
 ```sh
 cd docs

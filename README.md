@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://tw4.github.io/hana-orm/"><img src="https://raw.githubusercontent.com/mert-turkoglu/hana-orm/main/docs/public/social.png" alt="hana-orm: the type-safe ORM, made for SAP HANA" width="100%"></a>
+<a href="https://mert-turkoglu.github.io/hana-orm/"><img src="https://raw.githubusercontent.com/mert-turkoglu/hana-orm/main/docs/public/social.png" alt="hana-orm: the type-safe ORM, made for SAP HANA" width="100%"></a>
 
 # hana-orm
 
@@ -13,11 +13,11 @@ migrations as plain SQL you can review.
 [![npm downloads](https://img.shields.io/npm/dm/hana-orm?color=0f766e)](https://www.npmjs.com/package/hana-orm)
 [![CI](https://github.com/mert-turkoglu/hana-orm/actions/workflows/ci.yml/badge.svg)](https://github.com/mert-turkoglu/hana-orm/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-Apache%202.0-0f766e)](LICENSE)
-[![GitHub stars](https://img.shields.io/github/stars/tw4/hana-orm?style=flat&color=0f766e)](https://github.com/mert-turkoglu/hana-orm/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/mert-turkoglu/hana-orm?style=flat&color=0f766e)](https://github.com/mert-turkoglu/hana-orm/stargazers)
 
-[**Documentation**](https://tw4.github.io/hana-orm/) ·
-[Getting started](https://tw4.github.io/hana-orm/getting-started/) ·
-[Coming from Prisma](https://tw4.github.io/hana-orm/guides/from-prisma/) ·
+[**Documentation**](https://mert-turkoglu.github.io/hana-orm/) ·
+[Getting started](https://mert-turkoglu.github.io/hana-orm/getting-started/) ·
+[Coming from Prisma](https://mert-turkoglu.github.io/hana-orm/guides/from-prisma/) ·
 [Changelog](CHANGELOG.md)
 
 </div>
@@ -111,9 +111,9 @@ transactional DDL. Planning needs no database and no shadow database.
 | Exact `BIGINT` / `DECIMAL` | ✅ | ⚠️ convert yourself | ✅ |
 
 Coming from another tool? See the guides for
-[Prisma](https://tw4.github.io/hana-orm/guides/from-prisma/),
-[TypeORM](https://tw4.github.io/hana-orm/guides/from-typeorm/) and the
-[raw driver](https://tw4.github.io/hana-orm/guides/from-hana-client/).
+[Prisma](https://mert-turkoglu.github.io/hana-orm/guides/from-prisma/),
+[TypeORM](https://mert-turkoglu.github.io/hana-orm/guides/from-typeorm/) and the
+[raw driver](https://mert-turkoglu.github.io/hana-orm/guides/from-hana-client/).
 
 ## Quick start
 
@@ -127,8 +127,8 @@ npx hana-orm generate
 ```
 
 Requires Node.js 22.12+. Continue with
-[Getting started](https://tw4.github.io/hana-orm/getting-started/), or try it against a local
-[HANA Express in Docker](https://tw4.github.io/hana-orm/guides/testing/).
+[Getting started](https://mert-turkoglu.github.io/hana-orm/getting-started/), or try it against a local
+[HANA Express in Docker](https://mert-turkoglu.github.io/hana-orm/guides/testing/).
 
 ## Status
 
