@@ -24,8 +24,8 @@ before(async () => {
     "credit" DECIMAL(15,2) NOT NULL, UNIQUE ("team", "seat"))`);
   await db.member.createMany({
     data: [
-      { email: "a@example.com", name: "File İptal", team: "t", seat: 1 },
-      { email: "b@example.com", name: "File Revize", team: "t", seat: 2 },
+      { email: "a@example.com", name: "File İzmir", team: "t", seat: 1 },
+      { email: "b@example.com", name: "File Ankara", team: "t", seat: 2 },
       { email: "c@example.com", name: "İSTANBUL", team: "t", seat: 3 },
       { email: "d@example.com", name: "ΣΟΦΙΑΣ", team: "t", seat: 4 },
     ],
@@ -43,21 +43,21 @@ after(async () => {
 const names = async (where: MemberWhereInput) => (await db.member.findMany({ where, orderBy: { seat: "asc" }, select: { name: true } })).map((r) => r.name);
 
 test("equals / in / not with mode insensitive match 'İ' and 'i'", { skip }, async () => {
-  assert.deepEqual(await names({ name: { equals: "FILE İPTAL", mode: "insensitive" } }), ["File İptal"]);
-  assert.deepEqual(await names({ name: { equals: "file iptal", mode: "insensitive" } }), ["File İptal"]);
-  assert.deepEqual(await names({ name: { in: ["istanbul", "FILE REVIZE"], mode: "insensitive" } }), ["File Revize", "İSTANBUL"]);
-  assert.deepEqual(await names({ name: { not: "file iptal", mode: "insensitive" } }), ["File Revize", "İSTANBUL", "ΣΟΦΙΑΣ"]);
+  assert.deepEqual(await names({ name: { equals: "FILE İZMİR", mode: "insensitive" } }), ["File İzmir"]);
+  assert.deepEqual(await names({ name: { equals: "file izmir", mode: "insensitive" } }), ["File İzmir"]);
+  assert.deepEqual(await names({ name: { in: ["istanbul", "FILE ANKARA"], mode: "insensitive" } }), ["File Ankara", "İSTANBUL"]);
+  assert.deepEqual(await names({ name: { not: "file izmir", mode: "insensitive" } }), ["File Ankara", "İSTANBUL", "ΣΟΦΙΑΣ"]);
 });
 
 test("contains / startsWith with mode insensitive match 'İ' and 'i'", { skip }, async () => {
-  assert.deepEqual(await names({ name: { contains: "iptal", mode: "insensitive" } }), ["File İptal"]);
-  assert.deepEqual(await names({ name: { contains: "İPTAL", mode: "insensitive" } }), ["File İptal"]);
+  assert.deepEqual(await names({ name: { contains: "izmir", mode: "insensitive" } }), ["File İzmir"]);
+  assert.deepEqual(await names({ name: { contains: "İZMİR", mode: "insensitive" } }), ["File İzmir"]);
   assert.deepEqual(await names({ name: { startsWith: "ist", mode: "insensitive" } }), ["İSTANBUL"]);
   assert.deepEqual(await names({ name: { equals: "σοφιας", mode: "insensitive" } }), ["ΣΟΦΙΑΣ"], "final sigma: both sides lowered by HANA");
 });
 
 test("ilike() in the query builder matches 'İ' and 'i'", { skip }, async () => {
   const m = tables.member;
-  const rows = await db.select({ name: m.name }).from(m).where(ilike(m.name, "%iptal%"));
-  assert.deepEqual(rows, [{ name: "File İptal" }]);
+  const rows = await db.select({ name: m.name }).from(m).where(ilike(m.name, "%izmir%"));
+  assert.deepEqual(rows, [{ name: "File İzmir" }]);
 });
